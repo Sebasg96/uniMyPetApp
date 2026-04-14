@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">UnimyPet</string>
+
+    <!-- Navegación -->
+    <string name="nav_catalog">Catálogo</string>
+    <string name="nav_gallery">Galería</string>
+    <string name="nav_audio_care">Cuidados</string>
+
+    <!-- Catálogo -->
+    <string name="catalog_title">Catálogo de Productos</string>
+    <string name="catalog_subtitle">Encuentra todo lo que tu mascota necesita</string>
+    <string name="filter_all">Todos</string>
+    <string name="add_to_cart">Agregar al Carrito</string>
+    <string name="product_detail">Detalle del Producto</string>
+    <string name="price_format">$%1$.2f</string>
+
+    <!-- Galería -->
+    <string name="gallery_title">Galería de Mascotas</string>
+    <string name="gallery_subtitle">Conoce a nuestros amigos peludos</string>
+    <string name="adopt_button">¡Quiero Adoptar!</string>
+    <string name="pet_detail">Detalle de Mascota</string>
+    <string name="age_label">Edad</string>
+    <string name="breed_label">Raza</string>
+    <string name="video_section">Video</string>
+    <string name="video_not_available">Video no disponible para esta mascota</string>
+
+    <!-- Audio -->
+    <string name="audio_title">Cuidados de Mascotas</string>
+    <string name="audio_subtitle">Escucha consejos sobre el cuidado de tus mascotas</string>
+    <string name="play">Reproducir</string>
+    <string name="pause">Pausar</string>
+    <string name="audio_duration">Duración: %1$s</string>
+    <string name="audio_player_title">Reproductor de Audio</string>
+
+    <!-- General -->
+    <string name="back">Volver</string>
+    <string name="error_loading">Error al cargar el contenido</string>
+    <string name="category_label">Categoría</string>
+</resources>
